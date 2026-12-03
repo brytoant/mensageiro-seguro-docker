@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+volumes/
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.log
